@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MapFish BY</string>
+    <string name="calibration_title">Привязка карты глубин</string>
+    <string name="gps_waiting">Поиск спутников…</string>
+    <string name="gps_no_permission">Нет доступа к GPS</string>
+</resources>

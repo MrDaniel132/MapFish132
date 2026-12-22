@@ -1,0 +1,18 @@
+{
+  "name": "MapFish BY — Карты глубин",
+  "short_name": "MapFish BY",
+  "description": "GPS-карты глубин белорусских водоёмов с наложением схем и рыболовными точками",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09111E",
+  "theme_color": "#09111E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

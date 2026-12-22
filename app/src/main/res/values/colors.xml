@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#0B6E99</color>
+    <color name="primary_dark">#084D6E</color>
+    <color name="accent">#00B4D8</color>
+    <color name="surface_dark">#D9111927</color>
+    <color name="surface_card">#F2182232</color>
+    <color name="text_primary">#F4F7FB</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="gps_good">#22C55E</color>
+    <color name="gps_medium">#F59E0B</color>
+    <color name="gps_poor">#EF4444</color>
+</resources>
