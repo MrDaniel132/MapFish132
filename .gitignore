@@ -7,3 +7,8 @@ app/build/
 captures/
 *.apk
 *.aab
+
+node_modules/
+web/dist/
+image/
+*.jnx
